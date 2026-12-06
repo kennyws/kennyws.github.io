@@ -20,6 +20,20 @@ author_profile: true
     margin: 0.5rem 0 1rem 1.5rem;
     border-radius: 4px;
   }
+  .readings-page .section-nav {
+    margin: 0 0 1.5rem;
+    font-size: 0.95em;
+  }
+  .readings-page .section-nav a {
+    margin-right: 1rem;
+  }
+  /* Keep the image from overlapping the Books heading's divider line */
+  .readings-page h1 {
+    clear: both;
+    margin-top: 2.5rem;
+    padding-bottom: 0.3rem;
+    border-bottom: 1px solid #ddd;
+  }
   /* On narrow screens, put the image above the text instead of beside it */
   @media (max-width: 600px) {
     .readings-page .side-image {
@@ -36,19 +50,12 @@ author_profile: true
 
 <img class="side-image" src="/images/readings.jpg" alt="Describe the image here">
 
-<!--
-HOW TO ADD AN ENTRY
-Copy one entry (the "- **[Title]..." line plus its note), paste it at the top
-of the right section, and edit it. For a new topic, add a new "## Heading".
+<div class="section-nav">
+  <a href="#papers">Papers</a>
+  <a href="#books">Books</a>
+</div>
 
-ENTRY TEMPLATE:
-
-- **[Title of the paper or article](https://example.com/paper)**
-  Author One, Author Two. Venue or site, 2024.
-  One or two sentences on what it argues and why it stuck with you.
-
-IMAGE: change the src in the <img> line above to your image's path.
--->
+# Papers/Blog Posts
 
 ## Statistics
 
@@ -72,6 +79,34 @@ IMAGE: change the src in the <img> line above to your image's path.
 
 - **[Election Predictions as Martingales: An Arbitrage Approach](https://arxiv.org/pdf/1703.06351)**
 
-</div>
 
+# Books
+
+## Non-Fiction
+
+- **Fooled By Randomness**, Nassim Taleb
+
+- **When Genius Failed**, Roger Lowenstein
+
+- **The Art of Statistics**, David Spiegelhalter
+
+- **The Misbehavior of Markets**, Benoit Mandelbrot
+
+- **Barbarians at The Gate**, Brian Burrough & John Helyar
+
+- **Liar's Poker**, Michael Lewis
+
+- **A Colossal Failure of Common Sense**, Lawrence McDonald
+
+## Fiction
+
+- **Kokoro**, Natsume Sosecki
+
+- **The Snow Leopard**, Peter Matthiessen
+
+## Other
+
+- **Letters from a Stoic**, Seneca
+
+</div>
 
