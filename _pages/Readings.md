@@ -20,13 +20,6 @@ author_profile: true
     margin: 0.5rem 0 1rem 1.5rem;
     border-radius: 4px;
   }
-  .readings-page .section-nav {
-    margin: 0 0 1.5rem;
-    font-size: 0.95em;
-  }
-  .readings-page .section-nav a {
-    margin-right: 1rem;
-  }
   /* Keep the image from overlapping the Books heading's divider line */
   .readings-page h1 {
     clear: both;
@@ -49,11 +42,6 @@ author_profile: true
 <div class="readings-page" markdown="1">
 
 <img class="side-image" src="/images/readings.jpg" alt="Describe the image here">
-
-<div class="section-nav">
-  <a href="#papers">Papers</a>
-  <a href="#books">Books</a>
-</div>
 
 # Papers/Blog Posts
 
