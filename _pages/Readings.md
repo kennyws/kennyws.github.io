@@ -97,6 +97,12 @@ author_profile: true
 
 - **The Snow Leopard**, Peter Matthiessen
 
+- **The Sun Also Rises**, Ernest Hemingway
+
+- **Resurrection**, Leo Tolstoy
+
+- **The Castle**, Franz Kafka
+
 ## Other
 
 - **Letters from a Stoic**, Seneca
