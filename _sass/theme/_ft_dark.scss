@@ -1,0 +1,31 @@
+/* ==========================================================================
+   FT THEME - DARK VERSION
+   ========================================================================== */
+
+$ft-dark-bg                 : #262a33;
+$ft-dark-bg-light           : #33302e;
+$ft-dark-text               : #fff1e5;
+$ft-dark-text-muted         : #ccc1b7;
+$ft-dark-claret             : #ff7faa;
+$ft-dark-link               : #75b9e9;
+
+/* Dark theme for the site */
+html[data-theme="dark"] {
+    --global-base-color                 : #{$ft-dark-claret};
+    --global-bg-color                   : #{$ft-dark-bg};
+    --global-footer-bg-color            : #{$ft-dark-bg-light};
+    --global-border-color               : #66605c;
+    --global-dark-border-color          : #{$ft-dark-text-muted};
+    --global-code-background-color      : #{$ft-dark-bg-light};
+    --global-code-text-color            : #{$ft-dark-text};
+    --global-fig-caption-color          : #{$ft-dark-text-muted};
+    --global-link-color                 : #{$ft-dark-link};
+    --global-link-color-hover           : #{$ft-dark-claret};
+    --global-link-color-visited         : #{$ft-dark-link};
+    --global-masthead-link-color        : #{$ft-dark-text};
+    --global-masthead-link-color-hover  : #{$ft-dark-claret};
+    --global-text-color                 : #{$ft-dark-text};
+    --global-text-color-light           : #{$ft-dark-text-muted};
+    --global-thead-color                : #{$ft-dark-bg-light};
+    --ft-rule-color                     : #{$ft-dark-text};
+}

@@ -1,0 +1,156 @@
+/* ==========================================================================
+   FT THEME - LIGHT VERSION
+   Inspired by the Financial Times: salmon "paper" background, serif
+   headlines, claret and oxford-blue accents.
+   ========================================================================== */
+
+/* FT-style typefaces (loaded from Google Fonts in _includes/head/custom.html) */
+$serif                      : "Source Serif 4", Georgia, "Times New Roman", serif;
+$sans-serif                 : "Figtree", -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+$sans-serif-narrow          : $sans-serif;
+$global-font-family         : Georgia, "Source Serif 4", "Times New Roman", serif;
+$header-font-family         : $serif;
+$caption-font-family        : $sans-serif;
+
+/* FT palette */
+$ft-paper                   : #fff1e5;
+$ft-wheat                   : #f2dfce;
+$ft-black-80                : #33302e;
+$ft-black-60                : #66605c;
+$ft-black-20                : #ccc1b7;
+$ft-claret                  : #990f3d;
+$ft-oxford                  : #0f5499;
+$ft-teal                    : #0d7680;
+
+/* Color codes used for the theme */
+$primary-color              : $ft-claret;
+$gray                       : $ft-black-60;
+$dark-gray                  : $ft-black-80;
+$darker-gray                : #1a1817;
+$light-gray                 : $ft-black-20;
+$lighter-gray               : $ft-wheat;
+
+/* Color codes used for the site */
+$danger-color               : #cc0000;
+$info-color                 : $ft-oxford;
+$notice-color               : $ft-black-60;
+$success-color              : #458b00;
+$warning-color              : #ff8833;
+
+/* Other basic settings for the template */
+$border-radius              : 0;
+$box-shadow                 : none;
+$global-transition          : all 0.2s ease-in-out;
+$masthead-height            : 70px;
+$navicon-width              : 28px;
+$navicon-height             : 4px;
+$sidebar-link-max-width     : 250px;
+$sidebar-screen-min-width   : 1024px;
+
+/* Light theme for the site */
+:root {
+    --global-base-color                 : #{$ft-claret};
+    --global-bg-color                   : #{$ft-paper};
+    --global-footer-bg-color            : #{$ft-wheat};
+    --global-border-color               : #{$ft-black-20};
+    --global-dark-border-color          : #{$ft-black-60};
+    --global-code-background-color      : #{$ft-wheat};
+    --global-code-text-color            : #{$ft-black-80};
+    --global-fig-caption-color          : #{$ft-black-60};
+    --global-link-color                 : #{$ft-oxford};
+    --global-link-color-hover           : #{$ft-claret};
+    --global-link-color-visited         : #{$ft-oxford};
+    --global-masthead-link-color        : #{$ft-black-80};
+    --global-masthead-link-color-hover  : #{$ft-claret};
+    --global-text-color                 : #{$ft-black-80};
+    --global-text-color-light           : #{$ft-black-60};
+    --global-thead-color                : #{$ft-wheat};
+    --ft-rule-color                     : #{$ft-black-80};
+}
+
+/* ==========================================================================
+   FT finishing touches (apply to both light and dark)
+   ========================================================================== */
+
+body {
+    font-size: 1.05em;
+}
+
+h1, h2, h3, h4, h5, h6,
+.page__title,
+.archive__item-title {
+    font-family: $header-font-family;
+    font-weight: 600;
+    letter-spacing: -0.005em;
+}
+
+/* Masthead: heavy black rule under the nav, like the FT header */
+.masthead::after {
+    height: 2px;
+    background: var(--ft-rule-color);
+}
+
+.masthead__menu-item,
+.greedy-nav a {
+    font-family: $sans-serif;
+}
+
+.greedy-nav .masthead__menu-item--lg a,
+.masthead__menu-home-item a {
+    font-family: $header-font-family;
+    font-weight: 600;
+    font-size: 1.15em;
+}
+
+/* Section headings get the FT "rule above" treatment */
+.page__content h2 {
+    border-top: 4px solid var(--ft-rule-color);
+    border-bottom: none;
+    padding-top: 0.4em;
+}
+
+/* Links: FT-style underline */
+.page__content a,
+.archive a {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+    text-decoration-color: currentColor;
+}
+
+.page__content a:hover,
+.archive a:hover {
+    text-decoration-thickness: 2px;
+}
+
+/* Pull-quote style blockquotes */
+blockquote {
+    border-left: 4px solid var(--global-base-color);
+    font-family: $header-font-family;
+    font-style: normal;
+    font-size: 1.15em;
+}
+
+/* Meta and sidebar text in the sans face */
+.page__meta,
+.archive__item-excerpt,
+.author__urls,
+.page__footer,
+.sidebar {
+    font-family: $sans-serif;
+}
+
+.author__name {
+    font-family: $header-font-family;
+    font-weight: 600;
+}
+
+/* Square, claret buttons */
+.btn,
+.btn--primary {
+    border-radius: 0;
+}
+
+.page__footer {
+    border-top: 2px solid var(--ft-rule-color);
+}
