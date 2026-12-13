@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "CV"
+hide_title: true
 permalink: /cv/
 author_profile: true
 ---

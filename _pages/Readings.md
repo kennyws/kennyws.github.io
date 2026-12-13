@@ -10,7 +10,7 @@ author_profile: true
     margin: 0 auto;
     padding: 0 1.25rem 4rem;
     /* Change this line to switch the font for this page only */
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: "Newsreader", Georgia, "Times New Roman", serif;
     line-height: 1.65;
   }
   .readings-page .side-image {

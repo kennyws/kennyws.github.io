@@ -162,3 +162,27 @@ body .archive__subtitle {
     border-top: none;
     border-bottom: none;
 }
+
+/* Tighter spacing between subheadings and their text */
+body .page__content > :first-child {
+    margin-top: 0;
+}
+
+body .page__content h2 {
+    margin-top: 1.5em;
+    margin-bottom: 0.3em;
+}
+
+body .page__content h3 {
+    margin-top: 1.25em;
+    margin-bottom: 0.25em;
+}
+
+body .page__content hr {
+    margin: 0.25em 0;
+}
+
+body .page__content hr + h2,
+body .page__content hr + h3 {
+    margin-top: 0.75em;
+}
