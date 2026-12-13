@@ -147,3 +147,18 @@ textarea,
 select {
     font-family: $serif;
 }
+
+/* No horizontal rules anywhere: markdown "---" dividers become plain spacing */
+body hr {
+    border: 0;
+    height: 0;
+    margin: 1.25em 0;
+}
+
+/* Belt and braces: no heading rules site-wide */
+body h1, body h2, body h3, body h4, body h5, body h6,
+body .page__content h2,
+body .archive__subtitle {
+    border-top: none;
+    border-bottom: none;
+}
