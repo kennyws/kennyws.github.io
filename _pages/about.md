@@ -30,6 +30,7 @@ Interests
 Contact
 ------
 * Email: [xen5ek@virginia.edu](mailto:xen5ek@virginia.edu)
+* Google Scholar: [Profile](https://scholar.google.com/citations?user=Mk1PW8QAAAAJ&hl=en)
 * Location: Charlottesville, VA
 
 > "Reflect that nothing merits admiration except the spirit."
