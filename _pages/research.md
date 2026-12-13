@@ -11,7 +11,7 @@ author_profile: true
 
 Kicking for Goal or Touch? An Expected Points Framework for Penalty Decisions in Rugby Union
 ------
-*Published in the Journal of Quantitative Analysis in Sports (JQAS), 2026*
+*Journal of Quantitative Analysis in Sports (JQAS), 2026*
 
 The first application of an Expected Points framework to rugby union. Our paper builds decision maps showing when a team should kick for goal versus kick to touch after a penalty, conceptually similar to fourth-down decision models in the NFL.
 
@@ -20,7 +20,7 @@ The first application of an Expected Points framework to rugby union. Our paper 
 
 A Dynamic Rating System for NFL Pass Rushers and Blockers
 ------
-*Published in the Wharton Sports Analytics Journal, 2026*
+*Wharton Sports Analytics Journal, 2026*
 
 A framework for rating NFL offensive and defensive linemen using player tracking data and individual play interactions, combining Multinomial ELO and Ridge Regression approaches. Presented as a poster at the New England Symposium on Statistics in Sports (NESSIS) at Harvard University and at the Wharton Sports Business Summit.
 
