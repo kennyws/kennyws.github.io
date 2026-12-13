@@ -4,13 +4,14 @@
    headlines, claret and oxford-blue accents.
    ========================================================================== */
 
-/* FT-style typefaces (loaded from Google Fonts in _includes/head/custom.html) */
-$serif                      : "Source Serif 4", Georgia, "Times New Roman", serif;
-$sans-serif                 : "Figtree", -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-$sans-serif-narrow          : $sans-serif;
-$global-font-family         : Georgia, "Source Serif 4", "Times New Roman", serif;
+/* FT-style typeface: one news serif everywhere (Newsreader, a free stand-in
+   for the FT's licensed Financier; loaded in _includes/head/custom.html) */
+$serif                      : "Newsreader", Georgia, "Times New Roman", serif;
+$sans-serif                 : $serif;
+$sans-serif-narrow          : $serif;
+$global-font-family         : $serif;
 $header-font-family         : $serif;
-$caption-font-family        : $sans-serif;
+$caption-font-family        : $serif;
 
 /* FT palette */
 $ft-paper                   : #fff1e5;
@@ -84,15 +85,10 @@ h1, h2, h3, h4, h5, h6,
     letter-spacing: -0.005em;
 }
 
-/* Masthead: heavy black rule under the nav, like the FT header */
+/* Masthead: a single thin rule under the nav, like the FT header */
 .masthead::after {
-    height: 2px;
+    height: 1px;
     background: var(--ft-rule-color);
-}
-
-.masthead__menu-item,
-.greedy-nav a {
-    font-family: $sans-serif;
 }
 
 .greedy-nav .masthead__menu-item--lg a,
@@ -102,11 +98,11 @@ h1, h2, h3, h4, h5, h6,
     font-size: 1.15em;
 }
 
-/* Section headings get the FT "rule above" treatment */
-.page__content h2 {
-    border-top: 4px solid var(--ft-rule-color);
-    border-bottom: none;
-    padding-top: 0.4em;
+/* Clean headings: no rules above or below */
+.page__content h2,
+.archive__subtitle {
+    border: none;
+    padding-bottom: 0;
 }
 
 /* Links: FT-style underline */
@@ -131,15 +127,6 @@ blockquote {
     font-size: 1.15em;
 }
 
-/* Meta and sidebar text in the sans face */
-.page__meta,
-.archive__item-excerpt,
-.author__urls,
-.page__footer,
-.sidebar {
-    font-family: $sans-serif;
-}
-
 .author__name {
     font-family: $header-font-family;
     font-weight: 600;
@@ -151,6 +138,12 @@ blockquote {
     border-radius: 0;
 }
 
-.page__footer {
-    border-top: 2px solid var(--ft-rule-color);
+/* Keep the CV page, forms and buttons in the same serif */
+body .cv-container,
+.btn,
+button,
+input,
+textarea,
+select {
+    font-family: $serif;
 }
