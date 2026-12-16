@@ -63,7 +63,7 @@ author_profile: true
 
 - **[The Causal Effect of a Timeout at Stopping an Opposing Run in the NBA - Gibbs, Elmore, and Fosdick](https://projecteuclid.org/journals/annals-of-applied-statistics/volume-16/issue-3/The-causal-effect-of-a-timeout-at-stopping-an-opposing/10.1214/21-AOAS1545.pdf)**
 
-- - **[Analytics, have some humility: a statistical view of fourth-down decision making]([https://arxiv.org/pdf/1701.05976](https://arxiv.org/abs/2311.03490))**
+- **[Analytics, have some humility: a statistical view of fourth-down decision making]([https://arxiv.org/pdf/1701.05976](https://arxiv.org/abs/2311.03490))**
 
 
 ## Finance
