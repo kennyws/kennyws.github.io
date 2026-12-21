@@ -6,6 +6,18 @@ permalink: /projects/
 author_profile: true
 ---
 
+Turing Test Style Volatility Model
+------
+
+A good volatility model should be indistinguishable from real observed volatility. To this end, I tested various volatility models ability to fool a classifier into incorrectly classifying their output as real vol.
+
+<figure class="half">
+  <a href="/images/auc_by_model.png"><img src="/images/auc_by_model.png" alt="AUC of different volatility models"></a>
+  <a href="/images/fake_vs_real.png"><img src="/images/fake_vs_real.png" alt="Fake Simulated Runs and a Real One"></a>
+  <figcaption>Strength output with uncertainties (after Game Week 6)</figcaption>
+</figure>
+
+
 NFL and CFB Strength Ratings
 ------
 
