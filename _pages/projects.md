@@ -9,12 +9,17 @@ author_profile: true
 Turing Test Style Volatility Model
 ------
 
-A good volatility model should be indistinguishable from real observed volatility. To this end, I tested various volatility models ability to fool a classifier into incorrectly classifying their output as real vol.
+A good volatility model should be indistinguishable from real observed vol. To this end, I tested various volatility models ability to fool a classifier into incorrectly classifying their output as real vol.
 
-<figure class="half">
-  <a href="/images/auc_by_model.png"><img src="/images/auc_by_model.png" alt="AUC of different volatility models"></a>
-  <a href="/images/fake_vs_real.png"><img src="/images/fake_vs_real.png" alt="Fake Simulated Runs and a Real One"></a>
-  <figcaption>Strength output with uncertainties (after Game Week 6)</figcaption>
+<figure class="half" style="display: flex; align-items: center; gap: 1em;">
+  <a href="/images/auc_by_model.png" style="flex: 1;">
+    <img src="/images/auc_by_model.png" alt="AUC of different volatility models"
+         style="width: 100%; height: 320px; object-fit: contain;">
+  </a>
+  <a href="/images/fake_vs_real.png" style="flex: 1;">
+    <img src="/images/fake_vs_real.png" alt="Fake Simulated Runs and a Real One"
+         style="width: 100%; height: 320px; object-fit: contain;">
+  </a>
 </figure>
 
 
