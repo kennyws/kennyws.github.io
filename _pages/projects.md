@@ -6,7 +6,7 @@ permalink: /projects/
 author_profile: true
 ---
 
-Turing Test Style Volatility Model
+Turing Test for Volatility Models
 ------
 
 A good volatility model should be indistinguishable from real observed vol. To this end, I tested various volatility models ability to fool a classifier into incorrectly classifying their output as real vol.
